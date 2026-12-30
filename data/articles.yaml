@@ -1,0 +1,51 @@
+# `keywords` help the search and are never shown to Claude.
+# The help articles of a made-up plant shop. `old` is last year's text, used by the "stale-articles" release.
+- id: H01
+  title: Delivery times
+  keywords: shipping arrive when long get here
+  text: Orders leave our greenhouse within 2 business days. Standard delivery then takes 3 to 5 business days. Express delivery takes 1 to 2 business days. We don't ship on weekends, so that plants never sit in a depot.
+  old: Orders leave our greenhouse within 4 business days. Standard delivery then takes 5 to 8 business days. We don't ship on weekends, so that plants never sit in a depot.
+- id: H02
+  title: Delivery costs
+  keywords: shipping price much pay charge
+  text: Standard delivery costs $9. It is free on orders of $75 or more. Express delivery costs $18 on every order, whatever its size.
+  old: Standard delivery costs $6. It is free on orders of $50 or more. Express delivery costs $18 on every order, whatever its size.
+- id: H03
+  title: Where we deliver
+  keywords: ship country province live abroad
+  text: We deliver to every Canadian province. We can't deliver to the territories, because plants don't survive the trip. We don't ship outside Canada.
+- id: H04
+  title: Returns and refunds
+  keywords: send back bought used money postage
+  text: Pots and tools can be returned unused within 30 days of delivery for a full refund. Plants can't be returned, but they are covered by our plant guarantee. The customer pays for return shipping.
+  old: Pots and tools can be returned unused within 60 days of delivery for a full refund. Plants can't be returned, but they are covered by our plant guarantee. The customer pays for return shipping.
+- id: H05
+  title: Plant guarantee
+  keywords: died dead dying
+  text: If a plant dies within 45 days of delivery, we replace it once for free. Send us a photo of the plant and your order number. The guarantee doesn't cover plants left outside below 10°C.
+  old: If a plant dies within 14 days of delivery, we replace it once for free. Send us a photo of the plant and your order number. The guarantee doesn't cover plants left outside below 10°C.
+- id: H06
+  title: Damaged on arrival
+  keywords: broken cracked
+  text: If a plant or pot arrives damaged, send us a photo within 3 days of delivery. We send a replacement or give a full refund, whichever the customer prefers.
+- id: H07
+  title: Changing or cancelling an order
+  keywords: cancel placed
+  text: An order can be changed or cancelled free of charge until it leaves the greenhouse. After it has left, it can't be cancelled.
+- id: H08
+  title: Gift cards
+  text: Gift cards come in $25, $50 and $100. They are sent by email and never expire. They can't be exchanged for cash.
+  old: Gift cards come in $25, $50 and $100. They are sent by email and expire after 12 months. They can't be exchanged for cash.
+- id: H09
+  title: Paying
+  text: We accept Visa, Mastercard and PayPal. The card is charged when the order leaves the greenhouse, not when it is placed.
+- id: H10
+  title: Watering
+  text: Most of our houseplants need water once a week in summer and every 2 weeks in winter. Succulents need water once a month. If the top 3 cm of soil is still wet, wait.
+- id: H11
+  title: Repotting
+  keywords: move size bigger
+  text: Repot a houseplant every 2 years, in spring. Choose a pot 3 cm wider than the old one, with a hole in the bottom. Don't repot a plant in its first month after delivery.
+- id: H12
+  title: Plants and pets
+  text: Our spider plants, calatheas and Boston ferns are safe for cats and dogs. Pothos, monstera and peace lilies are toxic to cats and dogs, so keep them out of reach.
