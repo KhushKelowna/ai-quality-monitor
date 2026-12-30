@@ -128,7 +128,7 @@ function showAlert(alert: Alert): void {
   fact((alert.at - from).toLocaleString("en"), "replies from release to alert");
   fact(wrong.toLocaleString("en"), "of those were wrong");
   const gap = alert.since - from;
-  fact(gap <= 0 ? "At the release" : `${gap.toLocaleString("en")} later`, gap <= 0 ? "is when the monitor thinks it began" : "is when the monitor thinks it began, in replies");
+  fact(gap <= 0 ? "The release" : `Reply ${gap.toLocaleString("en")}`, "is where the monitor thinks it began");
   const proof = make("ul", "", "proof");
   const examples = [...new Map(released.filter((item) => item.signs[alert.signal]).map((item) => [item.question.id, item])).values()].slice(0, 3);
   for (const item of examples) {
@@ -139,7 +139,7 @@ function showAlert(alert: Alert): void {
   const back = make("button", "Go back to the approved version");
   back.addEventListener("click", rollBack);
   const harmless = chosen().harmful ? [] : [make("p", "This is a false alarm. Nothing got worse.")];
-  box.replaceChildren(make("h2", `Alert: ${words.name.toLowerCase()}, too often`), ...harmless, make("p", words.look), facts, proof, back);
+  box.replaceChildren(make("h2", words.alert), ...harmless, make("p", words.look), facts, proof, back);
   box.hidden = false;
 }
 

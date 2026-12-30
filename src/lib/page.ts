@@ -36,7 +36,7 @@ export function summary(rows: readonly Result[]): string {
 export function resultsTable(rows: readonly Result[]): string {
   const line = (row: Result) => {
     const signal = (Object.entries(row.first) as [Signal, number][]).sort((a, b) => b[1] - a[1])[0]?.[0];
-    const cells = [percent(row.caught, row.runs), row.delay === null ? "–" : row.delay.toLocaleString("en"), !row.harmful || row.bad === null ? "–" : row.bad.toLocaleString("en")];
+    const cells = [percent(row.caught, row.runs), !row.harmful || row.delay === null ? "–" : row.delay.toLocaleString("en"), !row.harmful || row.bad === null ? "–" : row.bad.toLocaleString("en")];
     return `<tr><th scope="row">${escapeHtml(row.name)}<small>${escapeHtml(row.what)}</small></th>${cells.map((cell) => `<td class="n">${cell}</td>`).join("")}<td>${signal && row.harmful ? SIGN_WORDS[signal].name : "–"}</td></tr>`;
   };
   const group = (title: string, harmful: boolean) => `<tbody><tr class="group"><th colspan="5" scope="colgroup">${title}</th></tr>${rows.filter((row) => row.harmful === harmful).map(line).join("")}</tbody>`;

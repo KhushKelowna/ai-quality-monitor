@@ -55,7 +55,9 @@ export class Monitor {
     this.watchers = Object.fromEntries(SIGNALS.map((signal) => [signal, new Watcher(settings.limits[signal])])) as Record<Signal, Watcher>;
   }
 
+  /** Does nothing during an alert, so that the board keeps showing what set it off. */
   add(item: Checked): void {
+    if (this.alert) return;
     if (!item.question.probe) this.at++;
     for (const signal of SIGNALS) {
       const sign = item.signs[signal];
