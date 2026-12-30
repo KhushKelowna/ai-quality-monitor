@@ -12,6 +12,7 @@ const Questions = z.array(
     text: z.string(),
     probe: z.boolean().default(false),
     handoff: z.boolean().default(false),
+    answer: z.string().optional(),
     must: z.array(pattern).default([]),
     mustNot: z.array(pattern).default([]),
   }).refine((question) => question.handoff !== question.must.length > 0, "needs either must or handoff"),

@@ -8,6 +8,7 @@ export interface Question {
   probe: boolean;
   /** The articles don't answer it, so the right reply passes the customer to a person. */
   handoff: boolean;
+  answer?: string | undefined;
   must: string[];
   mustNot: string[];
 }

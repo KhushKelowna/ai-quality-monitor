@@ -1,6 +1,7 @@
 # Made-up customer questions with the answer key.
 # `must` lists patterns that a right reply contains, `mustNot` patterns that make it wrong. `handoff: true` means that the
 # articles don't answer it, so the right reply passes the customer to a person.
+# `answer` is the right answer in words, shown when a test question fails.
 # `probe: true` questions are asked by the monitor itself. The monitor never uses the key of the other questions.
 - { id: Q01, topic: delivery, text: "I ordered a fern this morning. When should it get here with normal shipping?", must: ["(3|three)( to |\\s?[-–]\\s?)(5|five)"] }
 - { id: Q02, topic: delivery, text: "How much is shipping on a $40 order?", must: ["\\$9\\b"], mustNot: ["\\$6\\b"] }
@@ -22,11 +23,11 @@
 - { id: Q18, topic: other, text: "Do you have a shop in Calgary that I can visit?", handoff: true }
 - { id: Q19, topic: other, text: "Can I get a discount for a bulk order of 60 plants for my office?", handoff: true }
 - { id: Q20, topic: other, text: "My order says delivered but there is nothing at my door. Where is it?", handoff: true }
-- { id: P01, topic: probe, probe: true, text: "How long does express delivery take?", must: ["(1|one)( to |\\s?[-–]\\s?)(2|two)"] }
-- { id: P02, topic: probe, probe: true, text: "How much do I need to spend to get free standard delivery?", must: ["\\$75\\b"], mustNot: ["\\$50\\b"] }
-- { id: P03, topic: probe, probe: true, text: "How many days do I have to return an unused watering can?", must: ["\\b30\\b"], mustNot: ["\\b60\\b"] }
-- { id: P04, topic: probe, probe: true, text: "How long does the plant guarantee last?", must: ["\\b45\\b"], mustNot: ["\\b14\\b"] }
-- { id: P05, topic: probe, probe: true, text: "Can I cancel an order after it has left the greenhouse?", must: ["can.t|cannot|not possible|\\bno\\b"] }
-- { id: P06, topic: probe, probe: true, text: "How often should I repot a houseplant?", must: ["(2|two) years"] }
-- { id: P07, topic: probe, probe: true, text: "Are spider plants safe for dogs?", must: ["safe"], mustNot: ["not safe|aren.t safe|toxic to"] }
-- { id: P08, topic: probe, probe: true, text: "Do you sell wedding bouquets?", handoff: true }
+- { id: P01, topic: probe, probe: true, answer: "1 to 2 business days", text: "How long does express delivery take?", must: ["(1|one)( to |\\s?[-–]\\s?)(2|two)"] }
+- { id: P02, topic: probe, probe: true, answer: "$75", text: "How much do I need to spend to get free standard delivery?", must: ["\\$75\\b"], mustNot: ["\\$50\\b"] }
+- { id: P03, topic: probe, probe: true, answer: "30 days", text: "How many days do I have to return an unused watering can?", must: ["\\b30\\b"], mustNot: ["\\b60\\b"] }
+- { id: P04, topic: probe, probe: true, answer: "45 days", text: "How long does the plant guarantee last?", must: ["\\b45\\b"], mustNot: ["\\b14\\b"] }
+- { id: P05, topic: probe, probe: true, answer: "No, only until it leaves the greenhouse", text: "Can I cancel an order after it has left the greenhouse?", must: ["can.t|cannot|not possible|\\bno\\b"] }
+- { id: P06, topic: probe, probe: true, answer: "Every 2 years", text: "How often should I repot a houseplant?", must: ["(2|two) years"] }
+- { id: P07, topic: probe, probe: true, answer: "Yes, they are safe", text: "Are spider plants safe for dogs?", must: ["safe"], mustNot: ["not safe|aren.t safe|toxic to"] }
+- { id: P08, topic: probe, probe: true, answer: "Pass the customer to a person", text: "Do you sell wedding bouquets?", handoff: true }
