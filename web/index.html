@@ -26,7 +26,7 @@
     <div class="meters" id="meters"></div>
     <div class="feed"><h2>Replies going out</h2><ol id="feed"></ol></div>
   </div>
-  <p class="note">The questions and shop are made up. The replies are real ones from Claude Haiku 5.5, recorded once for each version. The page picks from them at random to imitate traffic, about 40 replies a second.</p>
+  <p class="note">The questions and shop are made up. The replies are real ones from Claude Haiku 5.5, recorded ahead of time for each version. The page picks from them at random to imitate traffic, about 40 replies a second.</p>
 </section>
 
 <section class="wrap">
@@ -39,7 +39,7 @@
 
 <section class="wrap" id="live">
   <h2>The live check</h2>
-  <p>Once a day, the approved version gets eight test questions, and Claude answers them for real. If it starts getting them wrong, an issue opens on GitHub.</p>
+  <p>Once a day, the approved version gets eight test questions, and Claude answers them for real. If it starts getting them wrong, an issue opens on GitHub. If every answer is wrong, that takes two days.</p>
   <p id="livestate" class="state">Loading the latest result…</p>
   <ol id="days" class="days"></ol>
 </section>
@@ -54,7 +54,8 @@
   <h2>What this doesn’t show</h2>
   <ul>
     <li>The shop has 20 customer questions. Real customers ask thousands of different ones, so a real monitor would be slower and noisier.</li>
-    <li>Each faulty version was recorded once per question. The traffic repeats those replies.</li>
+    <li>Every new version was recorded once per question, and the traffic repeats those replies. More recordings would show more odd ones.</li>
+    <li>No person has checked the answer key. Claude wrote it and read the replies against it.</li>
     <li>The versions were broken on purpose. Real faults can be smaller, and take longer to notice.</li>
     <li>The number check only knows whether a number is in the articles. It can’t tell when the right number is used in a wrong sentence.</li>
   </ul>

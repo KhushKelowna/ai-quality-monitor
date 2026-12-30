@@ -126,7 +126,7 @@ function showAlert(alert: Alert): void {
   const facts = make("ul", "", "facts");
   const fact = (value: string, text: string) => { const li = make("li"); li.append(make("strong", value), document.createTextNode(text)); facts.append(li); };
   fact((alert.at - from).toLocaleString("en"), "replies from release to alert");
-  fact(wrong.toLocaleString("en"), "of those were wrong or no help");
+  fact(wrong.toLocaleString("en"), "wrong or unhelpful replies by then");
   const gap = alert.since - from;
   fact(gap <= 0 ? "The release" : `Reply ${gap.toLocaleString("en")}`, "is where the monitor thinks it began");
   const proof = make("ul", "", "proof");

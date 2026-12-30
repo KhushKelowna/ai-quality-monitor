@@ -8,7 +8,7 @@ import { SIGN_WORDS } from "../src/lib/words.ts";
 import { ROOT } from "./load.ts";
 import { results, RUNS } from "./results.ts";
 
-const { settings, pools, rows } = await results();
+const { caughtWithoutTests, settings, pools, rows } = await results();
 const web = join(ROOT, "web");
 const site = join(ROOT, "site");
 await rm(site, { recursive: true, force: true });
@@ -23,7 +23,7 @@ const html = fill(await readFile(join(web, "index.html"), "utf8"), {
   summary: summary(rows),
   table: resultsTable(rows),
   runs: String(RUNS),
-  findings: await readFile(join(web, "findings.html"), "utf8"),
+  findings: fill(await readFile(join(web, "findings.html"), "utf8"), { runs: String(RUNS), staleCaught: String(caughtWithoutTests["stale-articles"] ?? 0) }),
   signs: SIGNALS.map((signal) => `<div><dt>${SIGN_WORDS[signal].name}</dt><dd>${SIGN_WORDS[signal].means}</dd></div>`).join(""),
   // "<" is escaped so that no reply can close the script tag.
   data: JSON.stringify(data).replaceAll("<", "\\u003c"),

@@ -44,5 +44,11 @@ export async function results() {
     measure("sale-week", "A sale week", "Nothing changes in the assistant. Customers ask about delivery four times as often.", false, healthy, SALE_WEEK),
     measure("healthy", "No change", "The approved version carries on.", false, healthy),
   ];
-  return { settings, pools: { ...pools, healthy }, everyHealthy, rows, questions };
+  // The same releases, watched without the monitor's own test questions (REQ-MEA-003).
+  const withoutTests = (pool: Checked[]) => pool.map((item) => (item.question.probe ? { ...item, signs: {} } : item));
+  const caughtWithoutTests = Object.fromEntries(releases.filter((release) => release.harmful).map((release) => {
+    const outcomes = Array.from({ length: RUNS }, (_, seed) => rehearse(settings, withoutTests(healthy), withoutTests(pools[release.id] ?? []), seed + 1)).filter((outcome) => !outcome.falseAlarm);
+    return [release.id, outcomes.filter((outcome) => outcome.alert).length] as const;
+  }));
+  return { caughtWithoutTests, settings, pools: { ...pools, healthy }, everyHealthy, rows, questions };
 }

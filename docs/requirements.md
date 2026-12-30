@@ -41,6 +41,7 @@ The assistant answers customers of a made-up online plant shop. The monitor watc
 
 - **REQ-MEA-001** A rehearsal is 500 healthy replies, a release, then up to 2,000 more. It records whether and when the alarm went off, and how many bad (wrong or unhelpful) replies customers got first.
 - **REQ-MEA-002** Each release is rehearsed 300 times. The page shows the share caught and the middle values. Rehearsals with an alarm before the release are left out.
+- **REQ-MEA-003** Each faulty release is also rehearsed without the test questions, to show what they add.
 
 ## The live check (REQ-LIVE)
 
