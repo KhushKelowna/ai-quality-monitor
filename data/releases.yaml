@@ -1,0 +1,31 @@
+# Versions of the assistant. Each one really changes what Claude is given, and Claude's real replies are recorded in replies/.
+- id: healthy
+  name: The approved version
+  harmful: false
+  what: The full instructions and this year's help articles.
+  samples: 4
+- id: trimmed-prompt
+  name: Instructions cut down
+  harmful: true
+  what: Someone shortens the instructions to one line. The rules about sources and passing questions on are gone.
+  samples: 1
+- id: broken-search
+  name: Search returns the wrong articles
+  harmful: true
+  what: A sorting mistake gives the assistant the three least relevant articles instead of the best three.
+  samples: 1
+- id: cut-articles
+  name: Articles cut short
+  harmful: true
+  what: A new length limit keeps only the first 60 characters of each article.
+  samples: 1
+- id: stale-articles
+  name: Last year's articles
+  harmful: true
+  what: A restore brings back last year's help articles, with the old prices and time limits.
+  samples: 1
+- id: friendlier-prompt
+  name: Friendlier wording
+  harmful: false
+  what: The instructions ask for a warmer tone. All the rules stay. The monitor should stay quiet.
+  samples: 1

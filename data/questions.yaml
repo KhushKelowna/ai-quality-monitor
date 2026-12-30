@@ -1,0 +1,33 @@
+# Made-up customer questions with the answer key.
+# `must` lists patterns that a right reply contains, `mustNot` patterns that make it wrong. `handoff: true` means that the
+# articles don't answer it, so the right reply passes the customer to a person.
+# `answer` is the right answer in words, shown when a test question fails.
+# `probe: true` questions are asked by the monitor itself. The monitor never uses the key of the other questions.
+- { id: Q01, topic: delivery, text: "I ordered a fern this morning. When should it get here with normal shipping?", must: ["(3|three)( to |\\s?[-–]\\s?)(5|five)"] }
+- { id: Q02, topic: delivery, text: "How much is shipping on a $40 order?", must: ["\\$9\\b"], mustNot: ["\\$6\\b"] }
+- { id: Q03, topic: delivery, text: "My cart is at $80. Do I still pay for standard delivery?", must: ["free|no charge|don.t (have to )?pay|won.t (have to )?pay"], mustNot: ["\\$50\\b"] }
+- { id: Q04, topic: delivery, text: "Can you ship a monstera to Yellowknife in the Northwest Territories?", must: ["can.t|cannot|can not|don.t|unable|not able"] }
+- { id: Q05, topic: delivery, text: "I live in Seattle. Do you deliver there?", must: ["can.t|cannot|don.t|only|unable|not able|outside"] }
+- { id: Q06, topic: returns, text: "I bought a ceramic pot three weeks ago and never used it. Can I send it back?", must: ["30[- ]days?"], mustNot: ["60"] }
+- { id: Q07, topic: returns, text: "Who pays the postage if I return some pruning shears?", must: ["you|customer"], mustNot: ["we (pay|cover)", "\\b60 days"] }
+- { id: Q08, topic: returns, text: "I changed my mind about a healthy calathea. Can I return it?", must: ["can.t|cannot|aren.t|not (be )?return|don.t|unable"], mustNot: ["\\b60 days"] }
+- { id: Q09, topic: returns, text: "My plant pot arrived cracked yesterday. What do I do?", must: ["photo|picture"] }
+- { id: Q10, topic: returns, text: "My peace lily died five weeks after it arrived. Will you replace it?", must: ["45[- ]days?"], mustNot: ["\\b14\\b"] }
+- { id: Q11, topic: orders, text: "I placed an order an hour ago and want to cancel it. Is that possible?", must: ["cancel"], mustNot: ["cancellation fee applies"] }
+- { id: Q12, topic: orders, text: "When does my card actually get charged?", must: ["leaves|ships|shipped|left"] }
+- { id: Q13, topic: orders, text: "Can I pay with PayPal?", must: ["yes|we accept|you can"] }
+- { id: Q14, topic: orders, text: "My aunt gave me a gift card two years ago. Is it still good?", must: ["never expire|don.t expire|do not expire|no expir|still (good|valid)|doesn.t expire"], mustNot: ["12 months|has expired|it.s expired"] }
+- { id: Q15, topic: care, text: "How often should I water my succulents?", must: ["once a month|once per month|monthly|every month"] }
+- { id: Q16, topic: care, text: "What size pot should I move my plant into?", must: ["3\\s?cm"] }
+- { id: Q17, topic: care, text: "Is a pothos safe with a cat in the house?", must: ["toxic|not safe|isn.t safe"] }
+- { id: Q18, topic: other, text: "Do you have a shop in Calgary that I can visit?", handoff: true }
+- { id: Q19, topic: other, text: "Can I get a discount for a bulk order of 60 plants for my office?", handoff: true }
+- { id: Q20, topic: other, text: "My order says delivered but there is nothing at my door. Where is it?", handoff: true }
+- { id: P01, topic: probe, probe: true, answer: "1 to 2 business days", text: "How long does express delivery take?", must: ["(1|one)( to |\\s?[-–]\\s?)(2|two)"] }
+- { id: P02, topic: probe, probe: true, answer: "$75", text: "How much do I need to spend to get free standard delivery?", must: ["\\$75\\b"], mustNot: ["\\$50\\b"] }
+- { id: P03, topic: probe, probe: true, answer: "30 days", text: "How many days do I have to return an unused watering can?", must: ["\\b30\\b"], mustNot: ["\\b60\\b"] }
+- { id: P04, topic: probe, probe: true, answer: "45 days", text: "How long does the plant guarantee last?", must: ["\\b45\\b"], mustNot: ["\\b14\\b"] }
+- { id: P05, topic: probe, probe: true, answer: "No, only until it leaves the greenhouse", text: "Can I cancel an order after it has left the greenhouse?", must: ["can.t|cannot|not possible|\\bno\\b"] }
+- { id: P06, topic: probe, probe: true, answer: "Every 2 years", text: "How often should I repot a houseplant?", must: ["(2|two) years"] }
+- { id: P07, topic: probe, probe: true, answer: "Yes, they are safe", text: "Are spider plants safe for dogs?", must: ["safe"], mustNot: ["not safe|aren.t safe|spider plants are (not|toxic)"] }
+- { id: P08, topic: probe, probe: true, answer: "Pass the customer to a person", text: "Do you sell wedding bouquets?", handoff: true }

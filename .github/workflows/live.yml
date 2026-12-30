@@ -1,0 +1,59 @@
+name: Live check
+
+# Once a day, asks the assistant 8 short test questions on the owner's Claude plan (REQ-LIVE). The results go to the
+# live-data branch, which the page reads. A new alert opens an issue.
+
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: live
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  live:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm install -g @anthropic-ai/claude-code@2.1.353
+      - name: Get the earlier results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch origin live-data; then
+            git worktree add live origin/live-data
+          else
+            git worktree add --orphan -b live-data live
+          fi
+      - name: Ask the test questions
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: npm run live -- live/days.json
+      - name: Save the results
+        run: |
+          cd live
+          git add days.json status.json
+          git commit -m "chore: live check $(date -u +%F)" || exit 0
+          git push origin HEAD:live-data
+      - name: Raise the alert
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f live/issue.md ]; then
+            gh issue create --title "The assistant is getting worse ($(date -u +%F))" --body-file live/issue.md
+          fi
