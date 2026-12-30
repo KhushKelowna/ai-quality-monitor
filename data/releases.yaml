@@ -3,7 +3,7 @@
   name: The approved version
   harmful: false
   what: The full instructions and this year's help articles.
-  samples: 3
+  samples: 4
 - id: trimmed-prompt
   name: Instructions cut down
   harmful: true

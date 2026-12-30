@@ -28,8 +28,11 @@ describe("watcher", () => {
 });
 
 describe("limits", () => {
-  it("REQ-DET-002: never calls a sign impossible because it was not seen", () => {
-    expect(usualRate(0, 40)).toBeCloseTo(0.0122, 3);
+  it("REQ-DET-002: allows for a small sample that looks better than the assistant is", () => {
+    // 1 - 0.05^(1/60), and the exact upper limits for 3 in 60.
+    expect(usualRate(0, 60)).toBeCloseTo(0.0487, 3);
+    expect(usualRate(3, 60)).toBeCloseTo(0.1239, 3);
+    expect(usualRate(0, 600)).toBeLessThan(usualRate(0, 60));
   });
   it.each([0.01, 0.1, 0.3])("REQ-DET-004: keeps false alarms near 1 in 100 at a usual rate of %d", (usual) => {
     const limits = calibrate(usual, 500, 0.01);

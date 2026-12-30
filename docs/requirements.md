@@ -27,19 +27,19 @@ The assistant answers customers of a made-up online plant shop. The monitor watc
 ## The alarm (REQ-DET)
 
 - **REQ-DET-001** Each warning sign has a CUSUM score. It rises with each sign, falls with each reply without one, and never goes below zero. The alarm goes off at the limit.
-- **REQ-DET-002** The usual rate comes from two healthy samples, with half a sighting added. A problem is 10 points above it or twice the rate, whichever is more.
+- **REQ-DET-002** The usual rate is the highest rate that still fits three healthy samples (one-sided 95% limit), because a small sample can look better than the assistant is. A problem is 10 points above it or twice the rate, whichever is more.
 - **REQ-DET-003** An alert says where the score last left zero, as an estimate of when the trouble began.
 - **REQ-DET-004** Each limit is set by simulation so that at most 1 in 100 healthy stretches of 2,000 replies gives a false alarm.
 
 ## Pretend traffic (REQ-SIM)
 
 - **REQ-SIM-001** Traffic is drawn at random from recorded replies. After every 100, the monitor asks its 8 test questions.
-- **REQ-SIM-002** False alarms are measured on a third healthy sample that the limits never saw.
+- **REQ-SIM-002** False alarms are measured on a fourth healthy sample that the limits never saw.
 - **REQ-SIM-003** Random numbers are seeded, so results can be repeated.
 
 ## Measuring the monitor (REQ-MEA)
 
-- **REQ-MEA-001** A rehearsal is 500 healthy replies, a release, then up to 2,000 more. It records whether and when the alarm went off, and how many wrong replies customers got first.
+- **REQ-MEA-001** A rehearsal is 500 healthy replies, a release, then up to 2,000 more. It records whether and when the alarm went off, and how many bad (wrong or unhelpful) replies customers got first.
 - **REQ-MEA-002** Each release is rehearsed 300 times. The page shows the share caught and the middle values. Rehearsals with an alarm before the release are left out.
 
 ## The live check (REQ-LIVE)

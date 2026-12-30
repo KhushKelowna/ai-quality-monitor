@@ -9,7 +9,7 @@ const questions: Question[] = [
   { ...base, id: "P01", topic: "probe", text: "Delivery time?", probe: true },
 ];
 const replies = (release: string, text: (question: Question) => string): Reply[] =>
-  [1, 2, 3].flatMap((sample) => questions.map((question) => ({ release, question: question.id, sample, model: "m", recordedAt: "", key: "", text: text(question) })));
+  [1, 2, 3, 4].flatMap((sample) => questions.map((question) => ({ release, question: question.id, sample, model: "m", recordedAt: "", key: "", text: text(question) })));
 const healthy = replies("healthy", () => "It takes 3 days in all. [H01]");
 const settings = learn(healthy, questions, articles);
 const checked = (list: Reply[]) => check(list, questions, articles, settings.length);

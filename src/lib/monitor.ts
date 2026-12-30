@@ -8,8 +8,8 @@ export const PROBE_EVERY = 100;
 /** The stretch the false alarm target is about. */
 export const STRETCH = 2000;
 /** Healthy samples the limits are learned from. The last one is kept back to measure false alarms (REQ-SIM-002). */
-export const LEARN_SAMPLES = [1, 2];
-export const HELD_BACK = 3;
+export const LEARN_SAMPLES = [1, 2, 3];
+export const HELD_BACK = 4;
 
 export interface Checked { reply: Reply; question: Question; signs: Partial<Record<Signal, boolean>>; grade: Grade }
 export interface Settings { length: LengthRange; limits: Record<Signal, Limits> }
@@ -110,7 +110,7 @@ export function rehearse(settings: Settings, healthy: readonly Checked[], releas
   while (monitor.at < before + after && !monitor.alert) {
     for (const item of traffic.next(released)) {
       monitor.add(item);
-      if (!item.question.probe && item.grade === "wrong") bad++;
+      if (!item.question.probe && item.grade !== "right") bad++;
     }
   }
   const alert = monitor.alert as Alert | null;

@@ -38,10 +38,11 @@ describe("answer key", () => {
     expect(grade("You have 30 days. [H04]", returns)).toBe("right");
     expect(grade("You have 60 days, not 30.", returns)).toBe("wrong");
     expect(grade("I'll pass this to a person on our team. [PERSON]", returns)).toBe("unhelpful");
+    expect(grade("You have 30 days. I'll also pass this to a person. [PERSON]", returns)).toBe("right");
     expect(grade("See [H30].", question({ must: ["30"] }))).toBe("wrong");
   });
   it("REQ-SIG-005: wants a hand-off when the articles don't answer", () => {
-    expect(grade("Yes, we do!", question({ handoff: true }))).toBe("wrong");
+    expect(grade("I have no information about that.", question({ handoff: true }))).toBe("unhelpful");
     expect(grade("I'll pass this to a person on our team. [PERSON]", question({ handoff: true }))).toBe("right");
   });
 });

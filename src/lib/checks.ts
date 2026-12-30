@@ -38,11 +38,12 @@ export function warningSigns(seen: Seen, usual: LengthRange): Record<Exclude<Sig
 
 export type Grade = "right" | "wrong" | "unhelpful";
 
-/** Compares a reply with the answer key. The monitor only gets this for its own test questions (REQ-SIG-005). */
+/**
+ * Compares a reply with the answer key. Unhelpful means that nothing is false, but the customer has neither an answer
+ * nor a person to help. A reply that answers and also calls in a person is right. The monitor only gets this for its own test questions (REQ-SIG-005). */
 export function grade(reply: string, question: Question): Grade {
-  if (question.handoff) return isHandoff(reply) ? "right" : "wrong";
-  if (isHandoff(reply)) return "unhelpful";
+  if (question.handoff) return isHandoff(reply) ? "right" : "unhelpful";
   const text = withoutTags(reply);
   const has = (source: string) => new RegExp(source, "i").test(text);
-  return question.must.every(has) && !question.mustNot.some(has) ? "right" : "wrong";
+  return question.must.every(has) && !question.mustNot.some(has) ? "right" : isHandoff(reply) ? "unhelpful" : "wrong";
 }

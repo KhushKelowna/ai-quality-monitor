@@ -39,9 +39,29 @@ export class Watcher {
   }
 }
 
-/** The usual rate from a healthy sample. Half a sighting is added, so that "never seen" is not taken for "impossible". */
+/**
+ * The highest usual rate that still fits a healthy sample: at any higher rate, a sample with so few sightings would come
+ * up less than 1 time in 20. A small sample can look better than the assistant really is, so its plain average would
+ * set off false alarms (REQ-DET-002).
+ */
 export function usualRate(seen: number, total: number): number {
-  return (seen + 0.5) / (total + 1);
+  if (seen >= total) return 0.95;
+  const chanceOfSoFew = (rate: number) => {
+    let term = (1 - rate) ** total;
+    let sum = term;
+    for (let count = 1; count <= seen; count++) {
+      term *= ((total - count + 1) / count) * (rate / (1 - rate));
+      sum += term;
+    }
+    return sum;
+  };
+  let [low, high] = [seen / total, 0.95];
+  for (let step = 0; step < 50; step++) {
+    const middle = (low + high) / 2;
+    if (chanceOfSoFew(middle) > 0.05) low = middle;
+    else high = middle;
+  }
+  return high;
 }
 
 /** A problem is 10 more in 100 than usual, or twice the usual rate, whichever is more (REQ-DET-002). */

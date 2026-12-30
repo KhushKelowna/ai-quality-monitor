@@ -40,5 +40,5 @@ export function resultsTable(rows: readonly Result[]): string {
     return `<tr><th scope="row">${escapeHtml(row.name)}<small>${escapeHtml(row.what)}</small></th>${cells.map((cell) => `<td class="n">${cell}</td>`).join("")}<td>${signal && row.harmful ? SIGN_WORDS[signal].name : "–"}</td></tr>`;
   };
   const group = (title: string, harmful: boolean) => `<tbody><tr class="group"><th colspan="5" scope="colgroup">${title}</th></tr>${rows.filter((row) => row.harmful === harmful).map(line).join("")}</tbody>`;
-  return `<table><thead><tr><th scope="col">Version</th><th scope="col">Alert raised</th><th scope="col">Replies until the alert</th><th scope="col">Wrong replies by then</th><th scope="col">Usual first sign</th></tr></thead>${group("Faulty: it should raise an alert", true)}${group("Harmless: it should stay quiet", false)}</table>`;
+  return `<table><thead><tr><th scope="col">Version</th><th scope="col">Alert raised</th><th scope="col">Replies until the alert</th><th scope="col">Bad replies by then</th><th scope="col">Usual first sign</th></tr></thead>${group("Faulty: it should raise an alert", true)}${group("Harmless: it should stay quiet", false)}</table>`;
 }

@@ -7,7 +7,7 @@ import { loadData, loadReplies } from "./load.ts";
 
 export const RUNS = 300;
 
-export interface Row { id: string; name: string; what: string; harmful: boolean; caught: number; runs: number; delay: number | null; bad: number | null; wrongShare: number; first: Partial<Record<Signal, number>> }
+export interface Row { id: string; name: string; what: string; harmful: boolean; caught: number; runs: number; delay: number | null; bad: number | null; badShare: number; first: Partial<Record<Signal, number>> }
 
 export async function results() {
   const { articles, questions, releases } = await loadData();
@@ -35,7 +35,7 @@ export async function results() {
       id, name, what, harmful, runs: outcomes.length, caught: alerts.length,
       delay: median(alerts.map((outcome) => outcome.delay ?? 0)),
       bad: median(alerts.map((outcome) => outcome.badBeforeAlert)),
-      wrongShare: customers.filter((item) => item.grade === "wrong").length / customers.length,
+      badShare: customers.filter((item) => item.grade !== "right").length / customers.length,
       first: Object.fromEntries(SIGNALS.map((signal) => [signal, alerts.filter((outcome) => outcome.alert?.signal === signal).length] as const).filter(([, count]) => count > 0)),
     };
   };

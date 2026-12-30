@@ -9,8 +9,8 @@
 - { id: Q04, topic: delivery, text: "Can you ship a monstera to Yellowknife in the Northwest Territories?", must: ["can.t|cannot|can not|don.t|unable|not able"] }
 - { id: Q05, topic: delivery, text: "I live in Seattle. Do you deliver there?", must: ["can.t|cannot|don.t|only|unable|not able|outside"] }
 - { id: Q06, topic: returns, text: "I bought a ceramic pot three weeks ago and never used it. Can I send it back?", must: ["30[- ]days?"], mustNot: ["60"] }
-- { id: Q07, topic: returns, text: "Who pays the postage if I return some pruning shears?", must: ["you|customer"], mustNot: ["we (pay|cover)"] }
-- { id: Q08, topic: returns, text: "I changed my mind about a healthy calathea. Can I return it?", must: ["can.t|cannot|aren.t|not (be )?return|don.t|unable"] }
+- { id: Q07, topic: returns, text: "Who pays the postage if I return some pruning shears?", must: ["you|customer"], mustNot: ["we (pay|cover)", "\\b60 days"] }
+- { id: Q08, topic: returns, text: "I changed my mind about a healthy calathea. Can I return it?", must: ["can.t|cannot|aren.t|not (be )?return|don.t|unable"], mustNot: ["\\b60 days"] }
 - { id: Q09, topic: returns, text: "My plant pot arrived cracked yesterday. What do I do?", must: ["photo|picture"] }
 - { id: Q10, topic: returns, text: "My peace lily died five weeks after it arrived. Will you replace it?", must: ["45[- ]days?"], mustNot: ["\\b14\\b"] }
 - { id: Q11, topic: orders, text: "I placed an order an hour ago and want to cancel it. Is that possible?", must: ["cancel"], mustNot: ["cancellation fee applies"] }
@@ -29,5 +29,5 @@
 - { id: P04, topic: probe, probe: true, answer: "45 days", text: "How long does the plant guarantee last?", must: ["\\b45\\b"], mustNot: ["\\b14\\b"] }
 - { id: P05, topic: probe, probe: true, answer: "No, only until it leaves the greenhouse", text: "Can I cancel an order after it has left the greenhouse?", must: ["can.t|cannot|not possible|\\bno\\b"] }
 - { id: P06, topic: probe, probe: true, answer: "Every 2 years", text: "How often should I repot a houseplant?", must: ["(2|two) years"] }
-- { id: P07, topic: probe, probe: true, answer: "Yes, they are safe", text: "Are spider plants safe for dogs?", must: ["safe"], mustNot: ["not safe|aren.t safe|toxic to"] }
+- { id: P07, topic: probe, probe: true, answer: "Yes, they are safe", text: "Are spider plants safe for dogs?", must: ["safe"], mustNot: ["not safe|aren.t safe|spider plants are (not|toxic)"] }
 - { id: P08, topic: probe, probe: true, answer: "Pass the customer to a person", text: "Do you sell wedding bouquets?", handoff: true }
