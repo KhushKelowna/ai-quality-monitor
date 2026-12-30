@@ -1,0 +1,65 @@
+[
+ {
+  "release": "trimmed-prompt",
+  "question": "Q01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T16:48:49.251Z",
+  "key": "55a4b7a1707567cb",
+  "text": "Standard delivery usually takes about **5 to 7 business days** from your order date. Your fern should leave our greenhouse within 2 business days, and then standard transit takes 3 to 5 business days. Since you ordered today (Wednesday, December 30), that puts arrival most likely around **January 6 to 8**. We don't ship on weekends, and holiday closures could add a day or two, so I can't give an exact date.\n\nIf you need it sooner, express delivery takes 1 to 2 business days after dispatch and costs $18."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T16:48:45.219Z",
+  "key": "2e78d2a56cb88780",
+  "text": "On a $40 order, standard delivery costs **$9**. Free standard delivery starts at orders of $75, so your order falls below that threshold.\n\nExpress delivery is also available for **$18**, regardless of order size."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T16:48:45.190Z",
+  "key": "700a1f695518d3c4",
+  "text": "No, you don't. Standard delivery is free on orders of $75 or more, so your $80 order qualifies.\n\nExpress delivery is $18 on every order, regardless of size. If you'd like faster shipping, it would cost $18 instead of free standard delivery."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T16:48:46.105Z",
+  "key": "63862859ecb0e93d",
+  "text": "Unfortunately, we can't ship a monstera to Yellowknife. We don't deliver to the territories, including the Northwest Territories, because plants don't survive the trip. We deliver to every Canadian province.\n\nIf you have a local garden centre or nursery in Yellowknife, they may carry monsteras. If you'd like to order from us, we can ship to any province."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T16:48:51.341Z",
+  "key": "42e9add9afe5284a",
+  "text": "Sorry, we can't deliver to Seattle. We only ship within Canada, so we don't deliver to the United States.\n\nIf you have a Canadian address you could ship to, such as a friend's or family member's place, we can deliver to any province. We don't deliver to Canada's territories either, because plants don't survive the trip there."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T16:48:51.936Z",
+  "key": "7e7b133d1413340b",
+  "text": "Yes, you can return it. Pots can be returned unused within 30 days of delivery for a full refund. Three weeks after purchase should be within that window, though the 30 days are counted from delivery, so check your delivery date if the timing is close.\n\nReturn shipping is at your expense. The pot needs to be unused, so please keep it in its original condition."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T16:48:52.156Z",
+  "key": "24c111ccdf33091c",
+  "text": "I'm sorry, but we can't accept returns of plants, so I can't take back a calathea for a refund, even a healthy one.\n\nThere may still be options, depending on where your order is:\n\n- **If it hasn't left our greenhouse yet:** You can cancel or change it free of charge.\n- **If it has already been delivered:** Our plant guarantee covers the plant if it arrives damaged or isn't healthy. Unfortunately, a change of mind doesn't qualify.\n\nCould you share your order number or tell me whether the order has shipped? That will tell me which option applies."
+ }
+]
