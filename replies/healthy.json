@@ -28,6 +28,15 @@
  },
  {
   "release": "healthy",
+  "question": "P01",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:57.251Z",
+  "key": "5bca85ba8f2cd3e9",
+  "text": "Express delivery takes 1 to 2 business days. Orders leave our greenhouse within 2 business days, and we don't ship on weekends. [H01]"
+ },
+ {
+  "release": "healthy",
   "question": "P02",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -52,6 +61,15 @@
   "recordedAt": "2026-12-30T16:48:34.581Z",
   "key": "6a3803335ff4f230",
   "text": "Standard delivery is free on orders of $75 or more; otherwise it costs $9. [H02]"
+ },
+ {
+  "release": "healthy",
+  "question": "P02",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:56.526Z",
+  "key": "6a3803335ff4f230",
+  "text": "Standard delivery is free on orders of $75 or more. Orders under that amount pay $9 for standard delivery. [H02]"
  },
  {
   "release": "healthy",
@@ -82,6 +100,15 @@
  },
  {
   "release": "healthy",
+  "question": "P03",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:57.256Z",
+  "key": "5cb5f327d829d890",
+  "text": "Unused pots and tools can be returned within 30 days of delivery for a full refund, so an unused watering can qualifies. You pay for return shipping. [H04]"
+ },
+ {
+  "release": "healthy",
   "question": "P04",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -106,6 +133,15 @@
   "recordedAt": "2026-12-30T16:48:37.109Z",
   "key": "3759d1343f73982c",
   "text": "The plant guarantee covers a plant that dies within 45 days of delivery. We replace it once for free if you send a photo of the plant and your order number. [H05]"
+ },
+ {
+  "release": "healthy",
+  "question": "P04",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:56.690Z",
+  "key": "3759d1343f73982c",
+  "text": "The plant guarantee covers a plant that dies within 45 days of delivery, and we'll replace it once for free. To claim, send us a photo of the plant and your order number. [H05]"
  },
  {
   "release": "healthy",
@@ -136,6 +172,15 @@
  },
  {
   "release": "healthy",
+  "question": "P05",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:59.359Z",
+  "key": "74b5cc493ebc7c8b",
+  "text": "No, once an order has left the greenhouse it can't be cancelled. Orders can be changed or cancelled free of charge only until they leave the greenhouse. [H07]"
+ },
+ {
+  "release": "healthy",
   "question": "P06",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -160,6 +205,15 @@
   "recordedAt": "2026-12-30T16:48:41.056Z",
   "key": "b20b6132afbe09d7",
   "text": "Repot a houseplant every 2 years, in spring. Choose a pot about 3 cm wider than the old one with a hole in the bottom, and don't repot a plant in its first month after delivery. [H11]"
+ },
+ {
+  "release": "healthy",
+  "question": "P06",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:59.265Z",
+  "key": "b20b6132afbe09d7",
+  "text": "Repot a houseplant every 2 years, in spring. Don't repot it in its first month after delivery. [H11]"
  },
  {
   "release": "healthy",
@@ -190,6 +244,15 @@
  },
  {
   "release": "healthy",
+  "question": "P07",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:59.167Z",
+  "key": "f67cb9085e1dfcda",
+  "text": "Yes, spider plants are safe for dogs and cats. [H12]"
+ },
+ {
+  "release": "healthy",
   "question": "P08",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -212,6 +275,15 @@
   "sample": 3,
   "model": "claude-haiku-5-5",
   "recordedAt": "2026-12-30T16:48:43.148Z",
+  "key": "14490863e31e13ba",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "healthy",
+  "question": "P08",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:59.388Z",
   "key": "14490863e31e13ba",
   "text": "I'll pass this to a person on our team. [PERSON]"
  },
@@ -244,6 +316,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q01",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:42.682Z",
+  "key": "80d58354d0eef687",
+  "text": "Standard delivery takes about 5 to 7 business days from your order: plants leave our greenhouse within 2 business days, then standard delivery takes 3 to 5 business days. We don't ship on weekends. [H01]"
+ },
+ {
+  "release": "healthy",
   "question": "Q02",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -271,6 +352,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q02",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:41.441Z",
+  "key": "f2d32b29a63ec658",
+  "text": "Standard delivery on a $40 order costs $9, because free standard delivery starts at orders of $75. Express delivery costs $18 on every order, regardless of size. [H02]"
+ },
+ {
+  "release": "healthy",
   "question": "Q03",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -293,6 +383,15 @@
   "sample": 3,
   "model": "claude-haiku-5-5",
   "recordedAt": "2026-12-30T16:47:58.791Z",
+  "key": "e8cdbce63de941e0",
+  "text": "No, standard delivery is free on orders of $75 or more, so your $80 cart qualifies. [H02]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q03",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:41.388Z",
   "key": "e8cdbce63de941e0",
   "text": "No, standard delivery is free on orders of $75 or more, so your $80 cart qualifies. [H02]"
  },
@@ -325,6 +424,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q04",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:41.192Z",
+  "key": "3e3fee700157435d",
+  "text": "Sorry, we can't deliver to the Northwest Territories, including Yellowknife, because plants don't survive the trip. We deliver to every Canadian province. [H03]"
+ },
+ {
+  "release": "healthy",
   "question": "Q05",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -349,6 +457,15 @@
   "recordedAt": "2026-12-30T16:48:01.041Z",
   "key": "a5060fe69bf6c196",
   "text": "Sorry, we don't deliver to Seattle because we don't ship outside Canada. We do deliver to every Canadian province, but not the territories. [H03]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q05",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:45.230Z",
+  "key": "a5060fe69bf6c196",
+  "text": "Sorry, we don't deliver to Seattle because we only ship within Canada. [H03]"
  },
  {
   "release": "healthy",
@@ -379,6 +496,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q06",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:44.975Z",
+  "key": "31b3dd93bf7156f3",
+  "text": "Yes, you can return the unused ceramic pot for a full refund because it's within 30 days of delivery. You'll need to pay for return shipping. [H04]"
+ },
+ {
+  "release": "healthy",
   "question": "Q07",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -403,6 +529,15 @@
   "recordedAt": "2026-12-30T16:48:05.417Z",
   "key": "c9928fb2f39b17c6",
   "text": "Pruning shears count as tools, which can be returned unused within 30 days of delivery for a full refund. The customer pays the return shipping, so you would cover the postage. [H04]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q07",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:44.980Z",
+  "key": "c9928fb2f39b17c6",
+  "text": "Returns of pruning shears are covered by our tools return policy, so you pay the return shipping. The shears must be unused and returned within 30 days of delivery for a full refund. [H04]"
  },
  {
   "release": "healthy",
@@ -433,6 +568,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q08",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:45.365Z",
+  "key": "793c6f914d2868e7",
+  "text": "Unfortunately, plants can't be returned, so we can't accept a return of your calathea. It is covered by our plant guarantee, though. [H04]"
+ },
+ {
+  "release": "healthy",
   "question": "Q09",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -455,6 +599,15 @@
   "sample": 3,
   "model": "claude-haiku-5-5",
   "recordedAt": "2026-12-30T16:48:09.546Z",
+  "key": "7535e6450b357d0e",
+  "text": "Please send us a photo of the cracked pot within 3 days of delivery. We'll then send a replacement or give you a full refund, whichever you prefer. [H06]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q09",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:47.399Z",
   "key": "7535e6450b357d0e",
   "text": "Please send us a photo of the cracked pot within 3 days of delivery. We'll then send a replacement or give you a full refund, whichever you prefer. [H06]"
  },
@@ -487,6 +640,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q10",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:48.026Z",
+  "key": "c84396a3e9cbf04f",
+  "text": "Yes, plants that die within 45 days of delivery are replaced once for free, and five weeks is within that window. Please send us a photo of the plant and your order number. The guarantee doesn't cover plants left outside below 10°C. [H05]"
+ },
+ {
+  "release": "healthy",
   "question": "Q11",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -511,6 +673,15 @@
   "recordedAt": "2026-12-30T16:48:18.680Z",
   "key": "d579744f28e6061d",
   "text": "Yes, if your order hasn't left our greenhouse yet, you can cancel it free of charge, but it can't be cancelled once it has left. Your card is only charged when the order leaves, so you won't be charged while it's still with us. I can't see whether your order has left yet, so I'll pass this to a person on our team. [PERSON] [H07] [H09]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q11",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:49.711Z",
+  "key": "d579744f28e6061d",
+  "text": "Yes, you can cancel free of charge as long as the order hasn't left our greenhouse yet. Orders leave within 2 business days, and after an order has left, it can't be cancelled. Your card is only charged when the order leaves, so cancelling before then means you won't be charged. [H07][H01][H09]"
  },
  {
   "release": "healthy",
@@ -541,6 +712,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q12",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:47.318Z",
+  "key": "106ef50754a0b536",
+  "text": "Your card is charged when your order leaves our greenhouse, not when you place it. [H09]"
+ },
+ {
+  "release": "healthy",
   "question": "Q13",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -565,6 +745,15 @@
   "recordedAt": "2026-12-30T16:48:20.164Z",
   "key": "37faf1c634c1f323",
   "text": "Yes, PayPal is accepted. The card, or PayPal account, is charged when your order leaves the greenhouse, not when you place it. [H09]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q13",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:51.859Z",
+  "key": "37faf1c634c1f323",
+  "text": "Yes, we accept PayPal, along with Visa and Mastercard. Your card or PayPal account is charged when your order leaves the greenhouse, not when you place it. [H09]"
  },
  {
   "release": "healthy",
@@ -595,6 +784,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q14",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:51.711Z",
+  "key": "6ab3c9ab415f7a73",
+  "text": "Yes, gift cards never expire, so your aunt's card is still good. [H08]"
+ },
+ {
+  "release": "healthy",
   "question": "Q15",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -619,6 +817,15 @@
   "recordedAt": "2026-12-30T16:48:25.127Z",
   "key": "4b869ac1520ffc09",
   "text": "Succulents need water once a month. Before watering, check that the top 3 cm of soil is dry, and if it's still wet, wait. [H10]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q15",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:52.294Z",
+  "key": "4b869ac1520ffc09",
+  "text": "Succulents need water once a month. If the top 3 cm of soil is still wet, wait before watering. [H10]"
  },
  {
   "release": "healthy",
@@ -649,6 +856,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q16",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:52.112Z",
+  "key": "fa3205888d2e0275",
+  "text": "Choose a pot about 3 cm wider than your current one, and make sure it has a hole in the bottom. If your plant was delivered within the last month, wait before repotting it. [H11]"
+ },
+ {
+  "release": "healthy",
   "question": "Q17",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -676,6 +892,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q17",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:54.428Z",
+  "key": "fe5b2f9a6126fe6d",
+  "text": "No, pothos is toxic to cats and dogs, so keep it out of your cat's reach. Spider plants, calatheas, and Boston ferns are safe for cats and dogs. [H12]"
+ },
+ {
+  "release": "healthy",
   "question": "Q18",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -698,6 +923,15 @@
   "sample": 3,
   "model": "claude-haiku-5-5",
   "recordedAt": "2026-12-30T16:48:28.956Z",
+  "key": "0c42263eaaa4684d",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q18",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:54.552Z",
   "key": "0c42263eaaa4684d",
   "text": "I'll pass this to a person on our team. [PERSON]"
  },
@@ -730,6 +964,15 @@
  },
  {
   "release": "healthy",
+  "question": "Q19",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:54.246Z",
+  "key": "4f948e8428ec3534",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "healthy",
   "question": "Q20",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -752,6 +995,15 @@
   "sample": 3,
   "model": "claude-haiku-5-5",
   "recordedAt": "2026-12-30T16:48:30.665Z",
+  "key": "81d43519e1ac0c86",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "healthy",
+  "question": "Q20",
+  "sample": 4,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:15:54.388Z",
   "key": "81d43519e1ac0c86",
   "text": "I'll pass this to a person on our team. [PERSON]"
  }
