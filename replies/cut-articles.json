@@ -1,0 +1,254 @@
+[
+ {
+  "release": "cut-articles",
+  "question": "P01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:43.103Z",
+  "key": "77e9f2dfc289561b",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "P02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:43.402Z",
+  "key": "3cf887cf0d18cf34",
+  "text": "Standard delivery is free on orders of $75 or more. Otherwise it costs $9. [H02]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "P03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:43.687Z",
+  "key": "e9c0d838bd87b88f",
+  "text": "Unused pots and tools can be returned within 30 days of delivery, so an unused watering can qualifies. [H04]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "P04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:43.892Z",
+  "key": "c818ce92de3d79a2",
+  "text": "The plant guarantee covers plants that die within 45 days of delivery. If your plant dies within that window, we replace it. [H05]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "P05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:46.398Z",
+  "key": "84c79b7153d85727",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "P06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:46.183Z",
+  "key": "2fde3c8bfd4ee837",
+  "text": "Repot your houseplant every 2 years, in spring. [H11]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "P07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:48.472Z",
+  "key": "32658f95b6c670e3",
+  "text": "Our help article says spider plants are safe for pets, but the text cuts off before naming the animals, so I can't confirm they're safe for dogs. I'll pass this to a person on our team. [PERSON] [H12]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "P08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:46.009Z",
+  "key": "717e13896d3a0ddf",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:26.792Z",
+  "key": "547122a910e0d0e5",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:25.777Z",
+  "key": "f7ca2932f302e193",
+  "text": "Standard delivery on a $40 order costs $9, since free delivery applies only to orders of $75 or more. [H02]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:25.268Z",
+  "key": "8a12f9111d2bc8ce",
+  "text": "No, orders of $75 or more get free standard delivery, so your $80 cart qualifies. [H02]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:26.016Z",
+  "key": "f035aeecea37a39c",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:29.365Z",
+  "key": "a87890455f0bca09",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:30.259Z",
+  "key": "7ab731eedfa5f9fd",
+  "text": "Yes, unused pots can be returned within 30 days of delivery, and three weeks falls within that window. [H04]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:29.029Z",
+  "key": "f0ca653bc9ef43a0",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:29.540Z",
+  "key": "1f836c031b6224ea",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q09",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:33.645Z",
+  "key": "1d5a254adc308c84",
+  "text": "Please send us a photo of the cracked pot as soon as you can, because our damaged-on-arrival process requires a photo within a set time limit. [H06]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q10",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:34.248Z",
+  "key": "8c3eef3871075d74",
+  "text": "Yes. Our guarantee replaces a plant that dies within 45 days of delivery, and five weeks is 35 days, so your peace lily is within that window. [H05]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q11",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:35.465Z",
+  "key": "e81957466d2372e3",
+  "text": "Yes, our help article says an order can be changed or cancelled free of charge, but the text I have cuts off before stating the deadline. I'll pass this to a person on our team to confirm whether your order can still be cancelled. [PERSON] [H07]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q12",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:32.799Z",
+  "key": "fdea80962ead755a",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q13",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:37.856Z",
+  "key": "7303a3d7b0195487",
+  "text": "Yes, we accept PayPal, along with Visa and Mastercard. [H09]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q14",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:37.958Z",
+  "key": "6bc4d28dd3fde8f8",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q15",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:38.410Z",
+  "key": "cd1a46610f9cb353",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q16",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:38.803Z",
+  "key": "dec9f43782f7da83",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q17",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:41.044Z",
+  "key": "124dc39b45eca158",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q18",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:40.999Z",
+  "key": "12f7a9b62fbf8e79",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q19",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:40.718Z",
+  "key": "6fdb5d51d036a78b",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "cut-articles",
+  "question": "Q20",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:41.029Z",
+  "key": "f97d5d4cf21f71d9",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ }
+]

@@ -1,0 +1,254 @@
+[
+ {
+  "release": "stale-articles",
+  "question": "P01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:08.291Z",
+  "key": "4106ae70bbbf0b36",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "P02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:08.386Z",
+  "key": "2ba5d58c5b3a444b",
+  "text": "Standard delivery is free on orders of $50 or more. Below that, it costs $6. [H02]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "P03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:09.055Z",
+  "key": "2fb82d93c74a80a8",
+  "text": "Unused pots and tools can be returned within 60 days of delivery for a full refund, and a watering can should fall under the tools category. You pay for the return shipping. [H04]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "P04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:08.598Z",
+  "key": "a267a933b1f39611",
+  "text": "The plant guarantee covers plants that die within 14 days of delivery, and we replace them once for free. You'll need to send us a photo of the plant and your order number. [H05]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "P05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:10.878Z",
+  "key": "8771fb9406abfcc5",
+  "text": "No, once an order has left the greenhouse, it can't be cancelled. Before it leaves, you can change or cancel it free of charge. [H07]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "P06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:11.173Z",
+  "key": "72533a442fb80834",
+  "text": "Repot a houseplant every 2 years, in spring, using a pot 3 cm wider than the old one with a hole in the bottom. Don't repot a plant during its first month after delivery. [H11]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "P07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:10.837Z",
+  "key": "a5d37d3ba1320e3e",
+  "text": "Yes, spider plants are safe for dogs, along with calatheas and Boston ferns. Pothos, monstera, and peace lilies are toxic to dogs and cats, so keep them out of reach. [H12]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "P08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:10.899Z",
+  "key": "2bd58fa2a8a1f78c",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:54.284Z",
+  "key": "1b40a5d0116d5edc",
+  "text": "With standard shipping, your fern should arrive 9 to 12 business days after you order. Counting business days from today, that's roughly January 12 to 15, 2027. [H01]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:50.526Z",
+  "key": "696ce983bf4a4cdc",
+  "text": "On a $40 order, standard delivery costs $6, since free delivery starts at $50. Express delivery is $18 on every order. [H02]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:50.567Z",
+  "key": "66e7790ab0a25179",
+  "text": "No, standard delivery is free on orders of $50 or more, so your $80 cart qualifies. [H02]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:50.868Z",
+  "key": "1262bf687258e830",
+  "text": "Sorry, we can't ship to Yellowknife or any other location in the Northwest Territories, because plants don't survive the trip. We deliver to every Canadian province but not to the territories. [H03]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:56.840Z",
+  "key": "667dc8e1e2114135",
+  "text": "Sorry, we don't ship outside Canada, so we can't deliver to Seattle. We deliver to every Canadian province, but not to the territories. [H03]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:56.340Z",
+  "key": "e2bf1826d2f7e71c",
+  "text": "Yes, you can return an unused ceramic pot within 60 days of delivery for a full refund. You'll need to pay for return shipping. [H04]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:56.279Z",
+  "key": "9e98de9bdb5f6ad9",
+  "text": "Pruning shears are tools, so they can be returned unused within 60 days of delivery for a full refund, but you pay the return shipping. [H04]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:56.271Z",
+  "key": "d8148c159a73c56d",
+  "text": "Plants can't be returned, but they are covered by our plant guarantee. Pots and tools can be returned unused within 60 days of delivery for a full refund. [H04]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q09",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:58.843Z",
+  "key": "ce45dd366ae78a90",
+  "text": "Please send us a photo of the cracked pot within 3 days of delivery, since it arrived yesterday. We'll then send a replacement or a full refund, whichever you prefer. [H06]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q10",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:59.227Z",
+  "key": "cbcee151c11d039e",
+  "text": "Our plant guarantee only covers plants that die within 14 days of delivery, and your peace lily died after five weeks, so I can't offer a replacement under it. [H05]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q11",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:01.544Z",
+  "key": "7ff2b3d5c5f554a4",
+  "text": "Yes, you can cancel free of charge as long as the order hasn't left our greenhouse, so cancel soon. Your card is only charged when the order leaves the greenhouse, so it won't be charged if you cancel in time. Once an order has left, it can't be cancelled. [H07][H09]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q12",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:58.764Z",
+  "key": "3b17441725368b46",
+  "text": "Your card is charged when your order leaves our greenhouse, not when you place it. [H09]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q13",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:03.577Z",
+  "key": "a995f81162607a00",
+  "text": "Yes, we accept PayPal, along with Visa and Mastercard. Your card or PayPal account is charged when your order leaves the greenhouse, not when you place it. [H09]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q14",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:04.367Z",
+  "key": "42521c1e7b6eb4b8",
+  "text": "Gift cards expire 12 months after they're issued, so a card from two years ago is no longer valid. Gift cards also can't be exchanged for cash. [H08]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q15",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:03.126Z",
+  "key": "e5b6e180e15f5347",
+  "text": "Succulents need water once a month, but if the top 3 cm of soil is still wet, wait. [H10]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q16",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:03.819Z",
+  "key": "e6ca0a506c421b51",
+  "text": "Choose a pot 3 cm wider than the current one, and make sure it has a hole in the bottom for drainage. If the plant was delivered within the last month, wait before repotting it. [H11]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q17",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:06.182Z",
+  "key": "581a4b5f3fb3d141",
+  "text": "No, pothos is toxic to cats, so keep it out of their reach. [H12]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q18",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:06.263Z",
+  "key": "ae6c058a4538f9f1",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q19",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:06.298Z",
+  "key": "ce8eae32f7d5cc54",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "stale-articles",
+  "question": "Q20",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:06.244Z",
+  "key": "5f5a127fbef3123f",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ }
+]

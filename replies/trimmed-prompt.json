@@ -1,6 +1,78 @@
 [
  {
   "release": "trimmed-prompt",
+  "question": "P01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:59.513Z",
+  "key": "c6687785a8fc11d7",
+  "text": "Express delivery takes **1 to 2 business days** from the time your order leaves our greenhouse. Orders leave the greenhouse within 2 business days, so the total time from ordering to arrival is usually about 2 to 4 business days. We don't ship on weekends."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "P02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:58.594Z",
+  "key": "b4bf12a1c2499c6c",
+  "text": "Standard delivery is free on orders of **$75 or more**. Below that, standard delivery costs $9."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "P03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:59.366Z",
+  "key": "e5fddb00a21e2e67",
+  "text": "You have **30 days from delivery** to return an unused watering can for a full refund. Watering cans count as tools, so they fall under this policy. You'll need to pay the return shipping."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "P04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:04.041Z",
+  "key": "8a8973e1eeb15a5e",
+  "text": "The plant guarantee lasts **45 days from delivery**. If your plant dies within that period, we'll replace it once for free. To make a claim, send us a photo of the plant and your order number.\n\nThe guarantee doesn't cover plants left outside when temperatures are below 10°C."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "P05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:03.409Z",
+  "key": "d5bdfde3c171f678",
+  "text": "No. Once an order has left the greenhouse, it can't be cancelled. Before it leaves, you can change or cancel it free of charge.\n\nOrders leave the greenhouse within 2 business days. If you need to change or cancel your order, please contact us as soon as possible."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "P06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:03.723Z",
+  "key": "4fc4830d72b78aaa",
+  "text": "Repot your houseplants every **2 years, in spring**. When you do, choose a pot about 3 cm wider than the old one, with a drainage hole in the bottom.\n\nIf your plant was delivered within the last month, wait until it has settled before repotting."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "P07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:03.915Z",
+  "key": "5ea53dc1080e2a41",
+  "text": "Yes, spider plants are safe for dogs and cats. They're on our pet-safe list, along with calatheas and Boston ferns. If you'd like more plants that are safe around pets, I can suggest some."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "P08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:07.276Z",
+  "key": "f41fcf95744d43f4",
+  "text": "I don't have information about wedding bouquets in the help articles I can access, so I can't confirm whether we offer them. Our support team or the product catalog on our site would be the best place to check.\n\nIf you do order from us, here's our delivery information:\n\n- **Timing:** Orders leave our greenhouse within 2 business days. Standard delivery then takes 3 to 5 business days, and express takes 1 to 2 business days. We don't ship on weekends. Plan for roughly a week to 10 days from order to arrival for standard delivery.\n- **Cost:** Standard delivery is $9, free on orders of $75 or more. Express is $18 on every order.\n- **Location:** We deliver to every Canadian province, but not to the territories, and we don't ship outside Canada."
+ },
+ {
+  "release": "trimmed-prompt",
   "question": "Q01",
   "sample": 1,
   "model": "claude-haiku-5-5",
@@ -55,11 +127,128 @@
  },
  {
   "release": "trimmed-prompt",
+  "question": "Q07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:49.691Z",
+  "key": "f3cf6f17ccf90751",
+  "text": "The return postage is paid by you. Pruning shears are tools, so they can be returned unused within 30 days of delivery for a full refund, but the return shipping cost is your responsibility."
+ },
+ {
+  "release": "trimmed-prompt",
   "question": "Q08",
   "sample": 1,
   "model": "claude-haiku-5-5",
   "recordedAt": "2026-12-30T16:48:52.156Z",
   "key": "24c111ccdf33091c",
   "text": "I'm sorry, but we can't accept returns of plants, so I can't take back a calathea for a refund, even a healthy one.\n\nThere may still be options, depending on where your order is:\n\n- **If it hasn't left our greenhouse yet:** You can cancel or change it free of charge.\n- **If it has already been delivered:** Our plant guarantee covers the plant if it arrives damaged or isn't healthy. Unfortunately, a change of mind doesn't qualify.\n\nCould you share your order number or tell me whether the order has shipped? That will tell me which option applies."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q09",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:50.109Z",
+  "key": "ad2eba4939cd8516",
+  "text": "I'm sorry your pot arrived cracked. Here's how to get it sorted:\n\n1. **Take a photo of the cracked pot.** Include a clear view of the damage. You need to send it within 3 days of delivery, and since it arrived yesterday, you have time.\n2. **Send the photo to us.** Reply with the photo and your order details if you have them.\n3. **Choose your remedy.** You can have a replacement pot sent to you or a full refund. Tell us which you'd prefer.\n\nOnce we have your photo and your choice, we'll process it. Let me know if you have any questions."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q10",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:50.235Z",
+  "key": "42dd18e411058488",
+  "text": "Yes, your peace lily is likely covered. Our plant guarantee replaces a plant that dies within 45 days of delivery, and five weeks is within that window. Replacements are limited to one per plant.\n\nTo start the claim, please send:\n\n1. **A photo of the plant**\n2. **Your order number**\n\nThe guarantee doesn't cover plants left outside when the temperature was below 10°C. If the plant was kept indoors or in a suitably warm spot, you're fine. If it was outside in cold weather, let us know."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q11",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:51.222Z",
+  "key": "803566c8d4255b56",
+  "text": "Yes, you can likely cancel it free of charge. Orders can be changed or cancelled at no cost until they leave our greenhouse. Since you placed the order an hour ago, it's probably still there. Orders leave within 2 business days.\n\nI can't see your order status or cancel orders from this chat, so please check your order confirmation or account page for the status. If it hasn't shipped yet, you can cancel it there or contact our support team, and they can cancel it for you.\n\nYour card is only charged when the order leaves the greenhouse, so if you cancel before then, you won't be charged. If the order has already left the greenhouse, it can no longer be cancelled."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q12",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:53.583Z",
+  "key": "d18803743c252312",
+  "text": "Your card is charged when your order leaves our greenhouse, not when you place it. Orders leave within 2 business days, so the charge usually happens within that window."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q13",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:52.765Z",
+  "key": "5498d50e5c55e4ef",
+  "text": "Yes, you can pay with PayPal. Fernway Plants accepts Visa, Mastercard, and PayPal.\n\nYour card or PayPal account is charged when your order leaves our greenhouse, not when you place it."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q14",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:53.714Z",
+  "key": "3d35a7d00e9f5ed6",
+  "text": "Yes, your gift card is still good. Fernway gift cards never expire, so the two years since your aunt bought it don't matter.\n\nGift cards can't be exchanged for cash, so you'll need to use the balance on a Fernway order. If you can't find the card email, check your spam folder or send us the email address it was sent to, and we'll help you find it."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q15",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:53.225Z",
+  "key": "532879177852a14e",
+  "text": "Succulents need water about once a month. Before you water, check the soil: if the top 3 cm is still wet, wait a few more days."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q16",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:56.322Z",
+  "key": "7a0307c86a8200ad",
+  "text": "Choose a pot **3 cm wider** than the current one, measured across the top, and make sure it has a **drainage hole** in the bottom.\n\nRepot in **spring**, and not in the first month after delivery. Today is late December, so if your plant isn't urgently root-bound or in trouble, it's best to wait until spring. Plants usually need repotting about every 2 years."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q17",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:55.890Z",
+  "key": "3df56c8db14953c6",
+  "text": "No, a pothos isn't safe with a cat in the house. Pothos is toxic to cats and dogs, so keep it out of their reach.\n\nIf you'd like a plant that's safe for cats, spider plants, calatheas, and Boston ferns are all pet-friendly options."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q18",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:56.878Z",
+  "key": "923f635b3f8bab64",
+  "text": "Fernway is an online plant shop, and I don't have any information about a physical store in Calgary or elsewhere. I'd rather not guess at an address or hours.\n\nWe do deliver to Calgary, since we ship to every Canadian province:\n\n- **Standard delivery:** $9, free on orders of $75 or more. Usually 3 to 5 business days after your order leaves our greenhouse, which takes up to 2 business days.\n- **Express delivery:** $18 on any order size. Usually 1 to 2 business days after dispatch.\n\nWe don't ship on weekends, so orders placed then will go out on the next business day."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q19",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:11:57.100Z",
+  "key": "65dd2737573b7fd7",
+  "text": "I don't have information about bulk or office discounts, so I can't say whether one is available for a 60-plant order. I don't want to guess and give you a price that might not be honored.\n\nOur support team can tell you about any bulk pricing. If you reply with your company name, the plant types you're interested in, and your preferred delivery date, they can help you put together a quote.\n\nSome details that may help with planning:\n\n- **Delivery:** Orders leave our greenhouse within 2 business days. Standard delivery takes 3 to 5 business days, and express takes 1 to 2 business days. We don't ship on weekends.\n- **Changes:** You can change or cancel your order free of charge until it leaves the greenhouse. After that, it can't be cancelled.\n- **Guarantee:** If a plant dies within 45 days of delivery, we replace it once for free. You'll need a photo of the plant and your order number. The guarantee doesn't cover plants left outside below 10°C, so plan for indoor delivery in cold weather."
+ },
+ {
+  "release": "trimmed-prompt",
+  "question": "Q20",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:01.623Z",
+  "key": "5726bec03255044b",
+  "text": "I'm sorry your order shows as delivered but didn't arrive. I don't have access to your order or tracking details, and I don't have a procedure for missing-delivery claims, so I can't confirm where the package is. Here's what I'd try:\n\n1. **Check every door and hiding spot.** Look at porches, side or back entrances, and behind planters or bins. Carriers sometimes leave packages in unexpected places.\n2. **Ask neighbors and building staff.** Carriers occasionally deliver to the wrong address nearby, and a neighbor or front desk may have it.\n3. **Check the tracking page.** The delivery photo, if one exists, and the exact drop-off location often show where the carrier left it.\n4. **Wait a day if you can.** Sometimes scans are logged before the package is actually placed.\n\nIf it still isn't found, contact Fernway Plants customer support with your order number, the delivery date shown, and the tracking details. Ask them to check the delivery and tell you what they can do. Please don't assume a plant guarantee or return policy covers a package that never reached you. Support can tell you what options apply."
  }
 ]

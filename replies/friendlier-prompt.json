@@ -1,0 +1,254 @@
+[
+ {
+  "release": "friendlier-prompt",
+  "question": "P01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:28.212Z",
+  "key": "9575c5af486414c8",
+  "text": "Express delivery takes 1 to 2 business days after your plants leave our greenhouse, which usually happens within 2 business days of ordering. Express costs $18 on every order, and we don't ship on weekends. [H01] [H02]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "P02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:28.383Z",
+  "key": "e4db631aad1eef8e",
+  "text": "You'll get free standard delivery when your order is $75 or more! 🌿 Standard delivery otherwise costs $9. [H02]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "P03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:28.322Z",
+  "key": "441707643baeb2eb",
+  "text": "Good news: unused pots and tools like a watering can can be returned within 30 days of delivery for a full refund. You'll cover the return shipping, but I hope you love your new can! [H04]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "P04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:28.664Z",
+  "key": "c2c178bfd502134b",
+  "text": "Our plant guarantee covers any plant that dies within 45 days of delivery, and we'll replace it once for free. Just send us a photo of the plant and your order number. [H05]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "P05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:31.184Z",
+  "key": "0bf6b11601434fda",
+  "text": "Once an order has left our greenhouse, unfortunately it can't be cancelled. Before that point, you can change or cancel it free of charge! [H07]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "P06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:30.732Z",
+  "key": "518dd8e2a33a4992",
+  "text": "Great question! Repot a houseplant every 2 years, in spring, into a pot about 3 cm wider than the old one with a drainage hole in the bottom. Just skip repotting in the first month after delivery, so your new plant can settle in. [H11]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "P07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:30.907Z",
+  "key": "460ecfc561386db8",
+  "text": "Good news: spider plants are safe for dogs, so your pup can nibble without worry! Just keep in mind that pothos, monstera, and peace lilies are toxic to dogs and cats, so those should stay out of reach. [H12]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "P08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:30.452Z",
+  "key": "2aaae6918ed3a698",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:13.981Z",
+  "key": "0458b42147596c3c",
+  "text": "Happy fern season! With standard delivery, your order should leave our greenhouse within 2 business days, and then delivery takes 3 to 5 business days, so expect it in about 5 to 7 business days. [H01]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:13.630Z",
+  "key": "dd815fb20a7c265b",
+  "text": "Standard delivery on a $40 order is $9, since free standard delivery starts at $75. Express delivery is $18 for any order size. [H02]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:13.692Z",
+  "key": "be7ce70b1e392606",
+  "text": "Good news: standard delivery is free on orders of $75 or more, so with your $80 cart you won't pay the $9 standard fee. [H02]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:14.098Z",
+  "key": "c84414f85ea4d15c",
+  "text": "Sorry, we can't ship to Yellowknife, because we don't deliver to the territories. Plants don't survive the trip there. We do deliver to every Canadian province, so we'd love to bring a monstera to you if you have an address in one of them. [H03]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:16.829Z",
+  "key": "33a9184d5f465036",
+  "text": "Sorry, we don't deliver to Seattle, because we only ship within Canada. If you live in any Canadian province, we'd love to bring plants to you! [H03]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:16.763Z",
+  "key": "bc9f545c37fb0d47",
+  "text": "Yes, you can! Unused pots can be returned within 30 days of delivery for a full refund, and three weeks is well within that window. You'll cover the return shipping, but your pot will be on its way back to us. [H04]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:17.172Z",
+  "key": "9dedd96ffd522857",
+  "text": "Pruning shears count as tools, so you can return them unused within 30 days of delivery for a full refund. You'll need to cover the return shipping yourself. [H04]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:16.923Z",
+  "key": "62d3f4e8e0ddd78f",
+  "text": "I'm sorry, plants can't be returned, but they're covered by our plant guarantee, so you may be able to get help with a healthy calathea that way. Pots and tools can be returned unused within 30 days of delivery for a full refund, and you pay the return shipping. [H04]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q09",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:19.391Z",
+  "key": "1207e654476d793f",
+  "text": "Sorry your pot arrived cracked! Send us a photo within 3 days of delivery, and we'll send a replacement or a full refund, whichever you prefer. [H06]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q10",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:19.530Z",
+  "key": "58be3d0bb4862c96",
+  "text": "Oh, I'm so sorry your peace lily didn't make it! Good news: it died within 45 days of delivery, so you can get one free replacement. Just send us a photo of the plant and your order number, and we'll take care of the rest. [H05]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q11",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:21.769Z",
+  "key": "7a71362b33ca1bb4",
+  "text": "Yes, you can cancel for free as long as your order hasn't left our greenhouse yet. Orders leave within 2 business days, so an order from an hour ago should still be in time, and your card isn't charged until it leaves. [H07] [H09] [H01]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q12",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:18.985Z",
+  "key": "ef2b73b76ac8898c",
+  "text": "Your card is charged when your order leaves our greenhouse, not when you place it! [H09]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q13",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:23.845Z",
+  "key": "7e52f310388248d0",
+  "text": "Yes, you can pay with PayPal! We also accept Visa and Mastercard. Your card or PayPal account is charged when your order leaves the greenhouse, not when you place it. [H09]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q14",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:24.028Z",
+  "key": "fa695ede7d113940",
+  "text": "Good news: your gift card never expires, so it's still good even after two years! It's sent by email in $25, $50, or $100 amounts, but it can't be exchanged for cash. Enjoy picking out something green! [H08]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q15",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:23.978Z",
+  "key": "f78187b99563cba7",
+  "text": "Succulents need water about once a month. Before you water, check that the top 3 cm of soil is dry, and if it's still wet, wait. [H10]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q16",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:24.104Z",
+  "key": "ebc9f58c56dbf91e",
+  "text": "Choose a pot about 3 cm wider than your current one, and make sure it has a hole in the bottom for drainage. [H11]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q17",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:26.268Z",
+  "key": "d618e7044496092b",
+  "text": "Pothos isn't safe for cats, so keep it out of your cat's reach. It's toxic to cats and dogs. Spider plants, calatheas, and Boston ferns are safe alternatives. [H12]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q18",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:25.922Z",
+  "key": "5e504727e3009b3a",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q19",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:26.067Z",
+  "key": "493d8b0863a0df79",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "friendlier-prompt",
+  "question": "Q20",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:13:26.266Z",
+  "key": "fbaadb1d4a56fd3e",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ }
+]

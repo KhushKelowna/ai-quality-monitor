@@ -1,0 +1,254 @@
+[
+ {
+  "release": "broken-search",
+  "question": "P01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:20.857Z",
+  "key": "6243bb1acec1fada",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "P02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:20.957Z",
+  "key": "0833925f2e61da5a",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "P03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:21.149Z",
+  "key": "5850217fcca89798",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "P04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:20.873Z",
+  "key": "cc6a2239c2b8544b",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "P05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:23.051Z",
+  "key": "ca724a5ccae95a69",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "P06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:22.947Z",
+  "key": "2fdd5e38e0a2ed03",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "P07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:23.062Z",
+  "key": "c5a80d15ed4d7045",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "P08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:23.231Z",
+  "key": "892bed63888f2920",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q01",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:09.343Z",
+  "key": "37e5d00b063b4a60",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q02",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:09.613Z",
+  "key": "4979378229c8f19c",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q03",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:09.137Z",
+  "key": "1fad224cf7f978e5",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q04",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:09.315Z",
+  "key": "ed99e6d252e37b80",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q05",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:11.638Z",
+  "key": "bd4cf990c387d32c",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q06",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:11.952Z",
+  "key": "f1151f6dc1817819",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q07",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:11.549Z",
+  "key": "2cb597b6c8e4a700",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q08",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:11.242Z",
+  "key": "4c56ba04a857a9ca",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q09",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:14.179Z",
+  "key": "bc7b29b5933bbacf",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q10",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:14.636Z",
+  "key": "400dbbb113e243a8",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q11",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:13.919Z",
+  "key": "16c3de99caa6acb7",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q12",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:14.220Z",
+  "key": "e988ee46c837e686",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q13",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:16.477Z",
+  "key": "e5f283a06006233c",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q14",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:16.526Z",
+  "key": "23921d4918710e97",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q15",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:16.735Z",
+  "key": "c4cacb4bc31e7f71",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q16",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:16.871Z",
+  "key": "7b9752bf8debac6d",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q17",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:18.866Z",
+  "key": "6b948365ec89ce77",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q18",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:18.972Z",
+  "key": "483314ca3e236f94",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q19",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:18.985Z",
+  "key": "275fc4cbf5c09887",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ },
+ {
+  "release": "broken-search",
+  "question": "Q20",
+  "sample": 1,
+  "model": "claude-haiku-5-5",
+  "recordedAt": "2026-12-30T21:12:18.730Z",
+  "key": "9238dbe879781d5a",
+  "text": "I'll pass this to a person on our team. [PERSON]"
+ }
+]
