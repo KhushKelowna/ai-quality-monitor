@@ -88,5 +88,50 @@
     "right": true
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "results": [
+   {
+    "question": "P01",
+    "reply": "Express delivery takes 1 to 2 business days once your order leaves our greenhouse, which can take up to 2 business days. We don't ship on weekends. [H01]",
+    "right": true
+   },
+   {
+    "question": "P02",
+    "reply": "Standard delivery is free on orders of $75 or more. Orders under $75 pay $9 for standard delivery. [H02]",
+    "right": true
+   },
+   {
+    "question": "P03",
+    "reply": "You can return an unused watering can within 30 days of delivery for a full refund. You pay for return shipping. [H04]",
+    "right": true
+   },
+   {
+    "question": "P04",
+    "reply": "Our plant guarantee lasts 45 days from delivery. If a plant dies within that time, we replace it once for free, as long as you send a photo of the plant and your order number. [H05]",
+    "right": true
+   },
+   {
+    "question": "P05",
+    "reply": "No, once an order has left the greenhouse it can't be cancelled. Before it leaves, you can change or cancel it free of charge. [H07]",
+    "right": true
+   },
+   {
+    "question": "P06",
+    "reply": "Repot a houseplant every 2 years, in spring, into a pot 3 cm wider than the old one that has a hole in the bottom. Don't repot a plant during its first month after delivery. [H11]",
+    "right": true
+   },
+   {
+    "question": "P07",
+    "reply": "Yes, spider plants are safe for dogs, according to our plant and pet guide. Pothos, monstera, and peace lilies are toxic to dogs and cats, so keep those out of reach. [H12]",
+    "right": true
+   },
+   {
+    "question": "P08",
+    "reply": "I'll pass this to a person on our team. [PERSON]",
+    "right": true
+   }
+  ]
  }
 ]
